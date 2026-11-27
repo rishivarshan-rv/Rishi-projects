@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="event.css">
+</head>
+<body>
+        <h1>EVENT-APPLICATION FORM</h1>
+    <form onsubmit="return validate()">
+        Username: <input type="text" id="user" onkeyup="checkUser()"><br><br>
+        Password: <input type="password" id="pass" onkeyup="checkPass()"><br>
+        <p id="msg"></p>
+        Student Name: <input type="text" required><br><br>
+        Email: <input type="email" required><br><br>
+        Age: <input type="number" id="age" required><br><br>
+        Phone: <input type="text" id="phone" required><br><br>
+        DOB: <input type="date" required><br><br>
+        Gender:
+        <select>
+            <option>Male</option>
+            <option>Female</option>
+        </select><br><br>
+        College Name: <input type="text" required><br><br>
+        Dept:
+        <select>
+            <option>CSE</option>
+            <option>ECE</option>
+            <option>IT</option>
+        </select><br><br>
+        Event:
+        <select>
+            <option>Coding</option>
+            <option>Quiz</option>
+        </select><br><br>
+
+        Address: <textarea required></textarea><br><br>
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <script src="event.js"></script>
+</body>
+</html>

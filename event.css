@@ -1,0 +1,14 @@
+body {
+    font-family: Arial;
+    margin-left: 600px;
+    margin-top: 50px;
+    
+}
+
+button {
+    background-color: green;
+    color: white;
+    padding: 8px 15px;
+}
+
+
